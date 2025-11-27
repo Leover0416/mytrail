@@ -1,0 +1,7 @@
+{
+  "name": "TailorTrack",
+  "description": "A specialized mobile-first web app for tailors to track alterations, manage orders, and visualize income. Features AI-powered clothing identification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
